@@ -1,0 +1,1941 @@
+{
+  "slug": "axleledger",
+  "siteId": "G07-axleledger",
+  "brandName": "AxleLedger",
+  "designVariant": "architect-slate",
+  "tagline": "Small-Fleet Mileage & Fuel Reconciliation System",
+  "siteUrl": "https://axleledger.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_dEWQ7wdFjIXeAcvT0cYoy",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Small Fleet Mileage & Fuel Reconciliation Pack",
+  "productShortName": "Fleet Reconciliation Pack",
+  "serviceOnly": false,
+  "niche": "US small-fleet owners and vehicle administrators",
+  "hero": {
+    "eyebrow": "Mileage, fuel and cost-per-mile for 1–12 vehicle fleets",
+    "titleHtml": "Every mile, gallon and receipt — <em>reconciled before the quarter closes.</em>",
+    "lead": "AxleLedger turns odometer logs, fuel card statements and fixed vehicle costs into one clean per-vehicle ledger, so you can spot a bad pump, a missing receipt or an under-recovered cost before your accountant does.",
+    "primaryCta": "Try the free fuel variance checker",
+    "secondaryCta": "Get the $19 fleet pack",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for vans, pickups and box trucks",
+      "Workbook works offline"
+    ],
+    "chip": "Made for 1–12 vehicle small fleets",
+    "badgeLabel": "Sample quarter variance",
+    "badgeValue": "$412",
+    "badgeNote": "caught on one fuel card · 7.8% over expected",
+    "heroAlt": "Fleet odometer log, fuel receipts and cost-per-mile summary on a dispatch desk"
+  },
+  "seo": {
+    "homeTitle": "Fleet Mileage & Fuel Reconciliation Calculators | AxleLedger",
+    "homeDescription": "Free calculators for small fleets: compare standard mileage and actual costs, check MPG and fuel card variance, price cost per mile and reconcile quarterly odometers — plus a $19 offline workbook.",
+    "proKitTitle": "AxleLedger Small Fleet Reconciliation Pack — $19 Offline Workbook",
+    "proKitDescription": "Reconcile odometer logs, fuel card statements and vehicle costs in one offline workbook. Four linked worksheets for mileage, fuel matching, cost per mile and quarterly variance. One-time $19.",
+    "guidesTitle": "Fleet Fuel, Mileage & Cost-Per-Mile Guides | AxleLedger",
+    "guidesDescription": "Practical guides for small-fleet owners: reconcile odometer and fuel card records, compare standard mileage with actual expense, and calculate a defensible cost per mile."
+  },
+  "pain": {
+    "eyebrow": "A cleaner way to close the fuel quarter",
+    "title": "From a shoebox of receipts to a mileage ledger you can explain.",
+    "lead": "Small fleets rarely lose money on one big purchase. They lose it in unlogged personal trips, fuel card swipes that do not match the tank, and fixed costs that never make it into the per-mile number. AxleLedger puts those records side by side before the quarter is filed.",
+    "beforeTag": "Before AxleLedger",
+    "beforeTitle": "Miles guessed, gallons unchecked.",
+    "beforeLead": "Odometer notes live in a glovebox, fuel receipts live in a card portal, and the quarterly total is assembled from memory the night before a tax appointment.",
+    "beforeItems": [
+      "Business mileage estimated from a rough percentage instead of opening and closing odometers.",
+      "Fuel card charges accepted without matching gallons to miles or expected MPG.",
+      "Insurance, tires and depreciation left out of the cost-per-mile figure.",
+      "No record of which vehicle or driver created the variance."
+    ],
+    "afterTag": "With AxleLedger",
+    "afterTitle": "Matched, priced, ready for the accountant.",
+    "afterLead": "You enter opening and closing odometers, attach the fuel card total and let one workbook show the gallons you expected, the variance you caught and the true cost per business mile.",
+    "afterItems": [
+      "Per-vehicle mileage logs that separate business, personal and commuting miles.",
+      "Fuel card matching with expected gallons, actual MPG and dollar variance.",
+      "A cost-per-mile model that includes fuel, maintenance, insurance, tires, fees and depreciation.",
+      "A quarterly reconciliation summary that shows what to question before filing."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Small Fleet Reconciliation Workbook",
+        "description": "Four linked worksheets: Odometer Log, Fuel Card Match, Cost-Per-Mile and Quarterly Variance.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Vehicle & Fuel Price Starter",
+        "description": "Editable vehicle list with baseline MPG, fuel price, fixed cost lines and quarter labels.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Quarterly Reconciliation Summary",
+        "description": "A one-page review sheet for owners and bookkeepers with mileage, fuel and variance lines.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Mileage & Fuel Formula Card",
+        "description": "A desk reference for standard mileage, actual expense, MPG, cost per mile and variance math.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the fleet workbook before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Small Fleet Reconciliation Pack — built for a working fleet, not a finance department.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One quarter, every vehicle, one reconciled story.",
+    "sideLead": "Start with the odometer log, match the fuel card, fold in fixed costs and close the quarter with a variance view you can email to your bookkeeper.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a vehicle price starter, a print-ready quarterly summary and a one-page formula card for the dispatch desk.",
+    "imageAlt": "Illustrated preview of the AxleLedger fleet mileage and fuel reconciliation workbook with four tabs",
+    "tabs": [
+      {
+        "key": "odometer",
+        "label": "Odometer Log",
+        "sheetTitle": "Odometer_Log.xlsx · Q4 2026 · Van 01",
+        "columns": [
+          "Date",
+          "Odometer",
+          "Business miles",
+          "Driver",
+          "Purpose"
+        ],
+        "numericCols": [
+          1,
+          2
+        ],
+        "rows": [
+          [
+            "Dec 02",
+            "42,118",
+            "96",
+            "M. Ortiz",
+            "Parts run · Job 214"
+          ],
+          [
+            "Dec 05",
+            "42,287",
+            "169",
+            "M. Ortiz",
+            "Supply pickup · Job 219"
+          ],
+          [
+            "Dec 11",
+            "42,520",
+            "233",
+            "J. Park",
+            "Install · Job 221"
+          ],
+          [
+            "Dec 18",
+            "42,701",
+            "181",
+            "M. Ortiz",
+            "Service call · Job 224"
+          ]
+        ],
+        "highlight": [
+          "Q4 total",
+          "42,701",
+          "679",
+          "2 drivers",
+          "6 jobs"
+        ],
+        "footer": "Opening odometer 41,102 and personal miles are separated on the Odometer Log tab.",
+        "pill": "679 business miles"
+      },
+      {
+        "key": "fuel",
+        "label": "Fuel Card Match",
+        "sheetTitle": "Fuel_Card_Match.xlsx · Van 01 · Q4 2026",
+        "columns": [
+          "Swipe",
+          "Gallons",
+          "Card charge",
+          "MPG",
+          "Variance"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Dec 03 · 42,118",
+            "14.8",
+            "$50.02",
+            "—",
+            "Reconciled"
+          ],
+          [
+            "Dec 09 · 42,287",
+            "27.6",
+            "$93.01",
+            "5.9 mpg",
+            "−3.4 gal"
+          ],
+          [
+            "Dec 15 · 42,520",
+            "31.4",
+            "$106.13",
+            "7.4 mpg",
+            "−1.8 gal"
+          ],
+          [
+            "Dec 22 · 42,701",
+            "18.2",
+            "$61.66",
+            "10.0 mpg",
+            "+0.6 gal"
+          ]
+        ],
+        "highlight": [
+          "Q4 fuel",
+          "486.2",
+          "$1,642.88",
+          "7.4 mpg",
+          "−18.6 gal"
+        ],
+        "footer": "Expected gallons use each vehicle's baseline MPG from the Vehicle Starter tab.",
+        "pill": "$412 over expected"
+      },
+      {
+        "key": "cpm",
+        "label": "Cost Per Mile",
+        "sheetTitle": "Cost_Per_Mile.xlsx · Van 01 · 2026",
+        "columns": [
+          "Cost bucket",
+          "Annual",
+          "Per mile",
+          "Share",
+          "Note"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Fuel",
+            "$3,286",
+            "$0.137",
+            "22.4%",
+            "24,000 miles at 18 mpg"
+          ],
+          [
+            "Maintenance + tires",
+            "$2,300",
+            "$0.096",
+            "15.7%",
+            "Service and replacement reserve"
+          ],
+          [
+            "Insurance + fees",
+            "$2,450",
+            "$0.102",
+            "16.7%",
+            "Commercial policy and registration"
+          ],
+          [
+            "Depreciation",
+            "$4,200",
+            "$0.175",
+            "28.7%",
+            "Replacement reserve"
+          ],
+          [
+            "Allocated overhead",
+            "$2,400",
+            "$0.100",
+            "16.4%",
+            "Dispatch, software and parking"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "$14,636",
+          "$0.610",
+          "100%",
+          "Before driver labor"
+        ],
+        "footer": "Fixed costs are spread across annual miles. Driver pay is kept separate on the Cost-Per-Mile tab.",
+        "pill": "$0.610 per mile"
+      },
+      {
+        "key": "variance",
+        "label": "Quarterly Variance",
+        "sheetTitle": "Quarterly_Variance.xlsx · Q4 2026",
+        "columns": [
+          "Vehicle",
+          "Miles",
+          "Expected gal",
+          "Actual gal",
+          "Gap"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Van 01",
+            "1,016",
+            "129.3",
+            "147.9",
+            "+18.6 gal"
+          ],
+          [
+            "Pickup 02",
+            "2,284",
+            "228.4",
+            "241.1",
+            "+12.7 gal"
+          ],
+          [
+            "Box truck 03",
+            "3,906",
+            "459.5",
+            "468.2",
+            "+8.7 gal"
+          ],
+          [
+            "Spare 04",
+            "412",
+            "48.5",
+            "46.0",
+            "−2.5 gal"
+          ]
+        ],
+        "highlight": [
+          "Fleet Q4",
+          "7,618",
+          "865.7",
+          "903.2",
+          "+37.5 gal"
+        ],
+        "footer": "Positive gaps mean more fuel was purchased than the mileage implies; investigate card sharing or unlogged trips.",
+        "pill": "37.5 gal unresolved"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work for a mixed fleet of pickups, vans and one box truck?",
+      "a": "Yes. The workbook is built around one row per vehicle, with its own baseline MPG, fuel price and fixed-cost lines. Add or remove vehicle rows as your fleet changes; the quarterly variance tab pulls from the same vehicle list."
+    },
+    {
+      "q": "Is AxleLedger a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-vehicle charges or renewals. The free calculators stay free, and the workbook files are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need accounting software or a fleet telematics system?",
+      "a": "No. The pack is a standard .xlsx workbook plus a .csv starter and PDF references. If you already export fuel card statements, paste the totals into the Fuel Card Match tab. If you keep paper receipts, enter the same fields manually."
+    },
+    {
+      "q": "Which mileage rate does the standard mileage calculator use?",
+      "a": "The rate is editable and starts at $0.70 per mile as a planning placeholder. Enter the current IRS business mileage rate for the tax year you are modelling. The calculator compares that standard deduction with your actual fuel, maintenance, insurance and depreciation costs."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to map your fuel card columns, email support and we will help you get the workbook running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A cleaner fuel quarter.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the reconciliation sheet, the pack is $19 once — and it is yours to keep.",
+    "cardEyebrow": "AxleLedger Small Fleet Reconciliation Pack",
+    "cardTitle": "Mileage, fuel and cost per mile in one offline workbook.",
+    "cardLead": "A complete reconciliation system for small fleets: odometer logs, fuel card matching, cost-per-mile modelling and quarterly variance.",
+    "note": "No subscription. No per-vehicle fees. Works offline.",
+    "features": [
+      "4-tab Small Fleet Reconciliation Workbook (.xlsx)",
+      "Vehicle & fuel price starter (.csv) with editable MPG and cost lines",
+      "Quarterly reconciliation summary with mileage, fuel and variance lines",
+      "Cost-per-mile model with fuel, maintenance, insurance, tires, fees and depreciation",
+      "Print-ready quarterly summary + one-page formula card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Pack — $19",
+    "guarantee": "14-day money-back guarantee. If the workbook does not fit your fleet workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Small Fleet Reconciliation Pack",
+    "heroEyebrow": "AxleLedger Small Fleet Reconciliation Pack",
+    "heroTitle": "Close the quarter with a mileage ledger you can defend.",
+    "heroLead": "Stop stitching together glovebox notes and fuel card exports. Get one offline workbook that keeps odometer logs, fuel matching, cost per mile and quarterly variance in sync — built for small US fleets.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-vehicle charges. 14-day money-back guarantee.",
+    "cta": "Get the Pack — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: odometer log, fuel card match, cost per mile and a quarterly variance view that shows where the gallons went.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from messy receipts to a reconciled quarter.",
+    "stepsLead": "Set up your vehicles and baseline MPG once. After that, each month is a short update and each quarter closes with a clear variance report.",
+    "steps": [
+      {
+        "title": "Load your vehicles and baseline numbers",
+        "description": "Enter each vehicle, its normal MPG, fuel price and fixed costs. The starter CSV gives you a place to collect the numbers before you paste them in."
+      },
+      {
+        "title": "Log miles and match fuel card charges",
+        "description": "Record opening and closing odometers, separate personal miles, then compare gallons purchased with expected gallons from the vehicle's baseline MPG."
+      },
+      {
+        "title": "Review cost per mile and quarterly variance",
+        "description": "See the true cost per business mile and the unresolved gallon gap by vehicle, then send the summary to your bookkeeper or use it to question a fuel card charge."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 pack.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them every quarter.",
+    "compareEyebrow": "Free tools vs Pro Pack",
+    "compareTitle": "Free calculators answer one question. The pack runs the quarter.",
+    "compareLead": "The free web calculators stay free. The pack is for fleets that want a repeatable, offline ledger that remembers every vehicle, receipt and quarter.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Pack · $19"
+    ],
+    "compareRows": [
+      [
+        "Mileage vs actual expense",
+        "Compare standard mileage and actual cost for one vehicle",
+        "Mileage & Expense tab with per-vehicle business-use share and export lines"
+      ],
+      [
+        "Fuel card matching",
+        "Check MPG and gallon variance for one fill period",
+        "Fuel Card Match tab with swipe-level expected gallons, MPG and dollar variance"
+      ],
+      [
+        "Cost per mile",
+        "Build one vehicle cost-per-mile estimate",
+        "Cost-Per-Mile tab with fuel, maintenance, tires, insurance, fees and depreciation"
+      ],
+      [
+        "Quarterly reconciliation",
+        "Reconcile one odometer period",
+        "Quarterly Variance tab across every vehicle with unresolved gallon gaps"
+      ],
+      [
+        "Fuel price updates",
+        "Enter one price at a time",
+        "Vehicle Starter with editable baseline MPG, fuel price and fixed-cost lines"
+      ],
+      [
+        "Bookkeeper handoff",
+        "Copy one summary",
+        "Print-ready quarterly reconciliation summary and formula card"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Pack questions",
+    "faqTitle": "A few things fleets ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The main workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The vehicle starter is a plain .csv, and the summary and formula card are PDFs. No macros or add-ins are required."
+      },
+      {
+        "q": "How many vehicles can I track?",
+        "a": "The workbook ships with example rows for a small mixed fleet and the formulas are row-based, so you can add vehicles up to the limits of your spreadsheet app. Fleets with 1–12 vehicles fit the intended layout comfortably."
+      },
+      {
+        "q": "Does the pack calculate tax deductions?",
+        "a": "It compares the standard mileage deduction with an actual-expense estimate using the inputs you provide, including fuel, maintenance, insurance and depreciation. It is a planning workbook, not tax advice; confirm the final treatment with your tax professional."
+      },
+      {
+        "q": "Can I use it for driver reimbursement?",
+        "a": "Yes. The odometer log separates business, personal and reimbursement miles, and the mileage calculator uses your chosen per-mile rate. Keep your policy rate in the starter file so the calculation matches what you actually pay drivers."
+      },
+      {
+        "q": "Does it handle mixed fuel types and older vehicles?",
+        "a": "Yes. Each vehicle has its own baseline MPG and cost lines. Older vehicles can carry higher maintenance and depreciation reserves, while newer trucks can use a lower maintenance number. The pack does not force one blended rate across the fleet."
+      }
+    ],
+    "buyTitle": "Get the AxleLedger Small Fleet Reconciliation Pack",
+    "buyLead": "Everything you need to reconcile mileage, fuel card charges and cost per mile — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab odometer, fuel match, cost-per-mile and quarterly variance workbook (.xlsx)",
+      "Vehicle & fuel price starter (.csv) plus two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "mileage-deduction-estimator",
+      "name": "Standard Mileage vs Actual Fuel Cost Estimator",
+      "navLabel": "Mileage Deduction Estimator",
+      "navHint": "Standard vs actual expense",
+      "cardTitle": "Standard Mileage vs Actual Fuel Cost Estimator",
+      "cardDescription": "Compare the standard mileage deduction with your real fuel, maintenance, insurance and depreciation costs for the same business miles.",
+      "cardCta": "Compare methods",
+      "icon": "scale",
+      "seoTitle": "Standard Mileage vs Actual Expense Calculator (Free) | AxleLedger",
+      "seoDescription": "Free fleet calculator comparing the standard mileage deduction with actual vehicle costs. Enter annual miles, business-use share, MPG, fuel price and fixed costs to see which method wins.",
+      "eyebrow": "Free mileage tool",
+      "heroTitle": "Standard Mileage vs Actual Fuel Cost Estimator",
+      "heroLead": "See which deduction method leaves you with the larger business expense — and the real cost per business mile behind it.",
+      "metaPills": [
+        "No sign-up",
+        "Compare both methods",
+        "Works on mobile"
+      ],
+      "intro": "The standard mileage rate is simple, but it is not always the larger deduction. This calculator runs both methods on the same annual mileage: standard rate times business miles, versus the business-use share of fuel, maintenance, insurance, depreciation and other fixed costs.",
+      "formulaTitle": "How the comparison is built",
+      "formulaLead": "Both methods use the same annual miles and business-use percentage. Change any assumption and the winning method updates immediately.",
+      "formulas": [
+        {
+          "label": "Business miles",
+          "code": "Annual miles × Business-use % ÷ 100",
+          "note": "Only miles driven for business count toward the deduction comparison."
+        },
+        {
+          "label": "Standard deduction",
+          "code": "Business miles × Standard rate per mile",
+          "note": "Set the rate to the current IRS business mileage rate for the tax year."
+        },
+        {
+          "label": "Total annual actual cost",
+          "code": "Fuel + Maintenance + Insurance + Depreciation + Other",
+          "note": "Fuel uses annual miles ÷ MPG × fuel price; maintenance uses a per-mile reserve."
+        },
+        {
+          "label": "Actual business deduction",
+          "code": "Total annual actual cost × Business-use %",
+          "note": "Fixed costs are allocated by the same business-use share, not by miles alone."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Annual miles",
+            "Miles driven in the tax year",
+            "24,000 mi"
+          ],
+          [
+            "Business miles",
+            "24,000 × 72%",
+            "17,280 mi"
+          ],
+          [
+            "Standard deduction",
+            "17,280 × $0.70",
+            "$12,096"
+          ],
+          [
+            "Annual fuel",
+            "24,000 ÷ 18 × $3.65",
+            "$4,866.67"
+          ],
+          [
+            "Annual maintenance",
+            "24,000 × $0.09",
+            "$2,160.00"
+          ],
+          [
+            "Other actual costs",
+            "Insurance + depreciation + other",
+            "$6,600.00"
+          ],
+          [
+            "Total actual cost",
+            "$4,866.67 + $2,160 + $6,600",
+            "$13,626.67"
+          ],
+          [
+            "Actual business deduction",
+            "$13,626.67 × 72%",
+            "$9,811.20"
+          ],
+          [
+            "Standard advantage",
+            "$12,096 − $9,811.20",
+            "$2,284.80"
+          ]
+        ]
+      },
+      "howToTitle": "How to compare mileage methods without mixing records",
+      "steps": [
+        "Use opening and closing odometers for the full tax year, then subtract documented personal miles to get business miles.",
+        "Enter the standard mileage rate for the tax year you are modelling; do not mix rates from two years in one comparison.",
+        "Add fuel cost from actual card or receipt totals. If you use an average fuel price, use the same period as the miles.",
+        "Include fixed costs you can substantiate: insurance, registration, tires, repairs, depreciation or lease payments.",
+        "Compare the two deductions, then keep the supporting log for whichever method you use on the return."
+      ],
+      "notes": [
+        {
+          "heading": "Standard mileage is not always the bigger number",
+          "body": "A high-mileage, fuel-efficient car often produces a larger standard deduction, while a heavy truck with high fuel, maintenance and depreciation can favor actual expenses. The only way to know is to run both methods on the same business miles. Keep the comparison with your year-end records so the choice is documented."
+        },
+        {
+          "heading": "Keep business-use percentage honest",
+          "body": "If a vehicle is used 72% for business, fixed costs such as insurance and depreciation are generally allocated at 72%. That percentage should come from the mileage log, not from a convenient round number. Update it whenever a vehicle moves to a different route, driver or job mix."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I switch between standard mileage and actual expenses?",
+          "a": "The rules depend on the vehicle and prior years, especially after using certain depreciation methods. This calculator compares the economics, not the tax eligibility. Confirm whether you can switch with a tax professional before filing."
+        },
+        {
+          "q": "Does the standard mileage rate cover fuel and maintenance?",
+          "a": "The standard rate is intended to cover operating and ownership costs such as fuel, maintenance, insurance and depreciation. When you choose standard mileage, you generally do not add those same costs again on top."
+        },
+        {
+          "q": "Should personal miles be included in annual miles?",
+          "a": "Yes for allocating fixed costs, because insurance and depreciation apply to the whole vehicle. The deduction itself uses business miles only. The calculator separates total annual miles from the business-use percentage."
+        }
+      ],
+      "calc": {
+        "title": "Standard Mileage vs Actual Fuel Cost Estimator",
+        "subtitle": "Two methods, same business miles, one clear winner.",
+        "kicker": "Mileage method",
+        "note": "Use the current IRS business mileage rate and your real annual costs. The comparison is a planning estimate, not tax advice.",
+        "presets": [
+          {
+            "key": "service-van",
+            "label": "Service van · 24k miles",
+            "values": {
+              "annualMiles": 24000,
+              "businessMilesPct": 72,
+              "standardRate": 0.7,
+              "fuelPrice": 3.65,
+              "mpg": 18,
+              "maintenancePerMile": 0.09,
+              "insuranceAnnual": 1800,
+              "depreciationAnnual": 4200,
+              "otherAnnual": 600
+            }
+          },
+          {
+            "key": "pickup-heavy",
+            "label": "Work pickup · high costs",
+            "values": {
+              "annualMiles": 32000,
+              "businessMilesPct": 80,
+              "standardRate": 0.7,
+              "fuelPrice": 3.85,
+              "mpg": 14,
+              "maintenancePerMile": 0.12,
+              "insuranceAnnual": 2300,
+              "depreciationAnnual": 6800,
+              "otherAnnual": 850
+            }
+          },
+          {
+            "key": "fuel-saver",
+            "label": "Compact car · mostly business",
+            "values": {
+              "annualMiles": 18500,
+              "businessMilesPct": 88,
+              "standardRate": 0.7,
+              "fuelPrice": 3.45,
+              "mpg": 31,
+              "maintenancePerMile": 0.05,
+              "insuranceAnnual": 1350,
+              "depreciationAnnual": 2900,
+              "otherAnnual": 400
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "annualMiles",
+            "label": "Annual miles",
+            "type": "number",
+            "default": 24000,
+            "min": 0,
+            "step": 500,
+            "unit": "mi",
+            "hint": "Total miles on the vehicle this year"
+          },
+          {
+            "key": "businessMilesPct",
+            "label": "Business-use share",
+            "type": "range",
+            "default": 72,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "standardRate",
+            "label": "Standard rate",
+            "type": "number",
+            "default": 0.7,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$",
+            "unit": "/mi",
+            "hint": "Use the current IRS business rate"
+          },
+          {
+            "key": "fuelPrice",
+            "label": "Fuel price",
+            "type": "number",
+            "default": 3.65,
+            "min": 0,
+            "step": 0.05,
+            "prefix": "$",
+            "unit": "/gal"
+          },
+          {
+            "key": "mpg",
+            "label": "Actual MPG",
+            "type": "number",
+            "default": 18,
+            "min": 1,
+            "step": 0.5,
+            "unit": "mpg"
+          },
+          {
+            "key": "maintenancePerMile",
+            "label": "Maintenance reserve",
+            "type": "number",
+            "default": 0.09,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$",
+            "unit": "/mi"
+          },
+          {
+            "key": "insuranceAnnual",
+            "label": "Insurance (annual)",
+            "type": "number",
+            "default": 1800,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "depreciationAnnual",
+            "label": "Depreciation / lease",
+            "type": "number",
+            "default": 4200,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "otherAnnual",
+            "label": "Other fixed costs",
+            "type": "number",
+            "default": 600,
+            "min": 0,
+            "step": 50,
+            "prefix": "$",
+            "hint": "Registration, parking, software and similar annual costs"
+          }
+        ],
+        "compute": "var miles=Math.max(0,Number(v.annualMiles));var pct=Math.min(100,Math.max(0,Number(v.businessMilesPct)));var businessMiles=miles*pct/100;var rate=Math.max(0,Number(v.standardRate));var standard=businessMiles*rate;var mpg=Math.max(1,Number(v.mpg));var fuel=miles/mpg*Math.max(0,Number(v.fuelPrice));var maintenance=miles*Math.max(0,Number(v.maintenancePerMile));var fixed=Math.max(0,Number(v.insuranceAnnual))+Math.max(0,Number(v.depreciationAnnual))+Math.max(0,Number(v.otherAnnual));var totalActual=fuel+maintenance+fixed;var actual=totalActual*pct/100;var advantage=standard-actual;var actualCostPerMile=miles>0?totalActual/miles:0;var businessCostPerMile=businessMiles>0?actual/businessMiles:0;return {standardDeduction:standard,actualDeduction:actual,advantage:advantage,effectiveCostPerMile:businessCostPerMile,annualMiles:miles,businessMiles:businessMiles,fuelAnnual:fuel,maintenanceAnnual:maintenance,totalActual:totalActual,actualCostPerMile:actualCostPerMile};",
+        "results": [
+          {
+            "key": "standardDeduction",
+            "label": "Standard mileage deduction",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Business miles × standard rate"
+          },
+          {
+            "key": "advantage",
+            "label": "Standard advantage",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Positive means standard mileage wins"
+          },
+          {
+            "key": "businessMiles",
+            "label": "Business miles",
+            "format": "integer",
+            "sub": "Annual miles × business-use share"
+          },
+          {
+            "key": "effectiveCostPerMile",
+            "label": "Actual cost / business mile",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Actual business deduction divided by business miles"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "annualMiles",
+            "label": "Annual miles",
+            "format": "integer"
+          },
+          {
+            "key": "businessMiles",
+            "label": "Business miles",
+            "format": "integer"
+          },
+          {
+            "key": "fuelAnnual",
+            "label": "Annual fuel cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "maintenanceAnnual",
+            "label": "Annual maintenance reserve",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "totalActual",
+            "label": "Total actual vehicle cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "actualDeduction",
+            "label": "Actual business deduction",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.advantage > 0",
+            "level": "ok",
+            "text": "Standard mileage produces the larger deduction on these inputs. Keep a clean business-mileage log to support the number."
+          },
+          {
+            "when": "m.advantage < 0",
+            "level": "info",
+            "text": "Actual expenses produce the larger deduction here. Confirm you are eligible to use actual expenses for this vehicle this year."
+          },
+          {
+            "when": "v.businessMilesPct < 50",
+            "level": "warn",
+            "text": "Business use is below 50%. Fixed costs are allocated at the same share, so the deduction is limited by the logged business miles."
+          },
+          {
+            "when": "m.actualCostPerMile > v.standardRate",
+            "level": "info",
+            "text": "Your actual cost per mile is above the standard rate. That does not automatically make actual expenses better, because only the business-use share is deductible."
+          }
+        ],
+        "copy": {
+          "title": "AXLELEDGER — MILEAGE METHOD COMPARISON",
+          "lines": [
+            "Annual miles: {annualMiles} · business-use share: {businessMilesPct}% · business miles: {businessMiles}",
+            "Standard rate: {standardRate}/mi · standard deduction: {standardDeduction}",
+            "Actual annual cost: {totalActual} · actual business deduction: {actualDeduction}",
+            "Standard advantage: {advantage}",
+            "Actual cost per business mile: {effectiveCostPerMile}"
+          ],
+          "footer": "Planning comparison only. Confirm method eligibility and the current mileage rate with your tax professional."
+        }
+      }
+    },
+    {
+      "slug": "fuel-discrepancy-checker",
+      "name": "Fleet MPG & Fuel Variance Checker",
+      "navLabel": "Fuel Variance Checker",
+      "navHint": "MPG and gallon gap",
+      "cardTitle": "Fleet MPG & Fuel Variance Checker",
+      "cardDescription": "Compare actual MPG and fuel card spend with the gallons your odometer miles should have used, then isolate the gap.",
+      "cardCta": "Check a fill period",
+      "icon": "drop",
+      "seoTitle": "Fleet MPG & Fuel Variance Calculator (Free) | AxleLedger",
+      "seoDescription": "Free fuel variance calculator for small fleets: enter odometer miles, gallons purchased, baseline MPG, fuel price and card spend to see actual MPG, excess gallons and dollar variance.",
+      "eyebrow": "Free fuel audit tool",
+      "heroTitle": "Fleet MPG & Fuel Variance Checker",
+      "heroLead": "Find out whether a fuel card swipe matches the miles on the odometer — before the variance becomes a quarterly surprise.",
+      "metaPills": [
+        "No sign-up",
+        "Gallon + dollar gap",
+        "Works on mobile"
+      ],
+      "intro": "A fuel card statement tells you what was bought, not whether the vehicle needed it. This calculator uses opening and closing odometers, gallons purchased and a baseline MPG to show actual MPG, expected gallons, the gallon gap and the dollar value of the variance.",
+      "formulaTitle": "The variance math in four lines",
+      "formulaLead": "Actual MPG is the starting point. Expected gallons translate the odometer miles into a fuel volume, and the difference is the variance you can investigate.",
+      "formulas": [
+        {
+          "label": "Miles driven",
+          "code": "Closing odometer − Opening odometer",
+          "note": "Use whole miles from the same vehicle and period as the fuel purchases."
+        },
+        {
+          "label": "Actual MPG",
+          "code": "Miles driven ÷ Gallons purchased",
+          "note": "Partial fill-ups distort this number; use a full-to-full period when possible."
+        },
+        {
+          "label": "Expected gallons",
+          "code": "Miles driven ÷ Baseline MPG",
+          "note": "Baseline MPG is the vehicle's normal route average, not the brochure number."
+        },
+        {
+          "label": "Gallon and dollar gap",
+          "code": "(Actual gallons − Expected gallons) × Fuel price",
+          "note": "A positive gap means more fuel was purchased than the miles imply."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Opening odometer",
+            "Start of the fill period",
+            "42,118 mi"
+          ],
+          [
+            "Closing odometer",
+            "End of the fill period",
+            "42,679 mi"
+          ],
+          [
+            "Miles driven",
+            "42,679 − 42,118",
+            "561 mi"
+          ],
+          [
+            "Actual MPG",
+            "561 ÷ 76.4 gal",
+            "7.34 mpg"
+          ],
+          [
+            "Expected gallons",
+            "561 ÷ 8.4 mpg",
+            "66.79 gal"
+          ],
+          [
+            "Gallon gap",
+            "76.4 − 66.79",
+            "+9.61 gal"
+          ],
+          [
+            "Expected fuel spend",
+            "76.4 × $3.42",
+            "$261.29"
+          ],
+          [
+            "Fuel card variance",
+            "$274.15 − $261.29",
+            "+$12.86"
+          ],
+          [
+            "Variance cost",
+            "9.61 × $3.42",
+            "$32.87"
+          ]
+        ]
+      },
+      "howToTitle": "How to check a fuel card period without chasing ghosts",
+      "steps": [
+        "Use opening and closing odometers from the same vehicle and the same date range as the fuel card statement.",
+        "Enter total gallons purchased in the period, including partial fill-ups, and the card spend from the statement.",
+        "Enter a realistic baseline MPG for that vehicle's route, season and load — not the best tank the truck ever produced.",
+        "Review actual MPG, expected gallons and the dollar variance. Then check the largest swings against receipts.",
+        "For a positive gap, look for card sharing, unlogged personal miles, fuel theft or a pending transaction from the prior period."
+      ],
+      "notes": [
+        {
+          "heading": "Why full-to-full matters",
+          "body": "If the first fill-up is partial and the last fill-up is full, the gallons purchased will not line up with the odometer miles. A full-to-full period starts with a full tank and ends with a full tank, so the fuel that left the tank matches the miles driven. If you cannot get a clean full-to-full period, treat the variance as a flag rather than a verdict."
+        },
+        {
+          "heading": "MPG is a route signal, not a grade",
+          "body": "Winter blend, idling, trailer weight, tire pressure and city delivery stops all move MPG. Compare a vehicle with its own recent baseline, not with a sister truck on a different route. A 7.8% shortfall on a delivery van is worth a look; the same percentage on a highway pickup may simply be a cold month."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why does the calculator show a positive gallon gap when the card is not overcharged?",
+          "a": "The gap compares gallons bought with gallons the miles imply. A positive gap can come from idling, a heavier load, low tire pressure, card sharing or a partially filled tank at the start. Check the largest receipts and the vehicle's route before assuming a billing problem."
+        },
+        {
+          "q": "What baseline MPG should I use for a work truck?",
+          "a": "Use the average MPG from three to five normal fill periods on the same route and season. Keep it in the vehicle starter file and update it when the route changes. A baseline that is too high creates a false positive every month."
+        },
+        {
+          "q": "Does this calculator catch a missing fuel receipt?",
+          "a": "It flags a mismatch between miles and gallons, not a specific missing receipt. A missing receipt usually creates a negative gap on the card side or a gap between card spend and pump price. Use the card spend variance line to see whether the statement total matches gallons times price."
+        }
+      ],
+      "calc": {
+        "title": "Fleet MPG & Fuel Variance Checker",
+        "subtitle": "Odometer miles, gallons and baseline MPG to one variance number.",
+        "kicker": "Fuel variance",
+        "note": "Use a full-to-full fill period when possible. Partial fill-ups and idle time can create a gap without any overcharge.",
+        "presets": [
+          {
+            "key": "delivery-van",
+            "label": "Delivery van · 561 miles",
+            "values": {
+              "odometerStart": 42118,
+              "odometerEnd": 42679,
+              "gallonsPurchased": 76.4,
+              "baselineMpg": 8.4,
+              "pricePerGallon": 3.42,
+              "fuelCardSpend": 274.15
+            }
+          },
+          {
+            "key": "pickup-route",
+            "label": "Pickup · 1,240 miles",
+            "values": {
+              "odometerStart": 51204,
+              "odometerEnd": 52444,
+              "gallonsPurchased": 89.4,
+              "baselineMpg": 15.2,
+              "pricePerGallon": 3.55,
+              "fuelCardSpend": 316.94
+            }
+          },
+          {
+            "key": "box-truck",
+            "label": "Box truck · 1,880 miles",
+            "values": {
+              "odometerStart": 88750,
+              "odometerEnd": 90630,
+              "gallonsPurchased": 214.2,
+              "baselineMpg": 8.9,
+              "pricePerGallon": 3.48,
+              "fuelCardSpend": 751.22
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "odometerStart",
+            "label": "Opening odometer",
+            "type": "number",
+            "default": 42118,
+            "min": 0,
+            "step": 1,
+            "unit": "mi"
+          },
+          {
+            "key": "odometerEnd",
+            "label": "Closing odometer",
+            "type": "number",
+            "default": 42679,
+            "min": 0,
+            "step": 1,
+            "unit": "mi"
+          },
+          {
+            "key": "gallonsPurchased",
+            "label": "Gallons purchased",
+            "type": "number",
+            "default": 76.4,
+            "min": 0,
+            "step": 0.1,
+            "unit": "gal"
+          },
+          {
+            "key": "baselineMpg",
+            "label": "Baseline MPG",
+            "type": "number",
+            "default": 8.4,
+            "min": 1,
+            "step": 0.1,
+            "unit": "mpg"
+          },
+          {
+            "key": "pricePerGallon",
+            "label": "Fuel price",
+            "type": "number",
+            "default": 3.42,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$",
+            "unit": "/gal"
+          },
+          {
+            "key": "fuelCardSpend",
+            "label": "Fuel card spend",
+            "type": "number",
+            "default": 274.15,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$",
+            "hint": "Total charged on the card for this period"
+          }
+        ],
+        "compute": "var start=Math.max(0,Number(v.odometerStart));var end=Math.max(0,Number(v.odometerEnd));var miles=Math.max(0,end-start);var gallons=Math.max(0,Number(v.gallonsPurchased));var baseline=Math.max(1,Number(v.baselineMpg));var price=Math.max(0,Number(v.pricePerGallon));var spend=Math.max(0,Number(v.fuelCardSpend));var actualMpg=gallons>0?miles/gallons:0;var expectedGallons=miles/baseline;var gap=gallons-expectedGallons;var variancePct=expectedGallons>0?gap/expectedGallons*100:0;var expectedSpend=gallons*price;var cardVariance=spend-expectedSpend;var fuelCost=gallons*price;var costPerMile=miles>0?fuelCost/miles:0;return {miles: miles, actualMpg:actualMpg, expectedGallons:expectedGallons, varianceGal:gap, variancePct:variancePct, expectedSpend:expectedSpend, cardVariance:cardVariance, varianceCost:gap*price, costPerMile:costPerMile, fuelCost:fuelCost};",
+        "results": [
+          {
+            "key": "actualMpg",
+            "label": "Actual MPG",
+            "format": "number",
+            "digits": 1,
+            "sub": "Miles driven ÷ gallons purchased"
+          },
+          {
+            "key": "varianceGal",
+            "label": "Gallon gap",
+            "format": "number",
+            "digits": 1,
+            "sub": "Positive means more fuel than expected"
+          },
+          {
+            "key": "varianceCost",
+            "label": "Cost of gallon gap",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Gallon gap × fuel price"
+          },
+          {
+            "key": "costPerMile",
+            "label": "Fuel cost per mile",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Fuel spend at the pump price"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "miles",
+            "label": "Miles driven",
+            "format": "integer"
+          },
+          {
+            "key": "expectedGallons",
+            "label": "Expected gallons",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "variancePct",
+            "label": "Gallon variance",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "expectedSpend",
+            "label": "Expected spend at fuel price",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "cardVariance",
+            "label": "Card vs pump-price variance",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "fuelCost",
+            "label": "Fuel cost at pump price",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.variancePct > 8",
+            "level": "warn",
+            "text": "The gallon gap is above 8%. Check for card sharing, unlogged trips, idling or a pending swipe from the prior period."
+          },
+          {
+            "when": "m.variancePct < -8",
+            "level": "info",
+            "text": "Purchased gallons are well below the expected amount. A partial starting tank or a missing receipt can cause a negative gap."
+          },
+          {
+            "when": "Math.abs(m.cardVariance) > 5",
+            "level": "warn",
+            "text": "Card spend differs from gallons × fuel price by more than $5. Look for fees, a price mismatch or a split transaction."
+          },
+          {
+            "when": "m.actualMpg > 0",
+            "level": "ok",
+            "text": "Use a full-to-full period when possible. Partial fill-ups make the MPG and gallon gap less reliable."
+          }
+        ],
+        "copy": {
+          "title": "AXLELEDGER — FUEL VARIANCE CHECK",
+          "lines": [
+            "Odometer: {odometerStart} to {odometerEnd} · miles: {miles}",
+            "Gallons purchased: {gallonsPurchased} · actual MPG: {actualMpg} · baseline: {baselineMpg}",
+            "Expected gallons: {expectedGallons} · gap: {varianceGal} ({variancePct}%)",
+            "Gap cost at {pricePerGallon}/gal: {varianceCost}",
+            "Fuel card spend: {fuelCardSpend} · card variance: {cardVariance}"
+          ],
+          "footer": "Check receipts and full-to-full fill periods before treating a variance as an overcharge."
+        }
+      }
+    },
+    {
+      "slug": "cost-per-mile-calculator",
+      "name": "Fleet Operating Cost-Per-Mile Calculator",
+      "navLabel": "Cost-Per-Mile Calculator",
+      "navHint": "Fixed, variable and total CPM",
+      "cardTitle": "Fleet Operating Cost-Per-Mile Calculator",
+      "cardDescription": "Build a real cost per mile from fuel, maintenance, insurance, depreciation, tires and annual fees.",
+      "cardCta": "Price a mile",
+      "icon": "gauge",
+      "seoTitle": "Fleet Cost-Per-Mile Calculator (Free) | AxleLedger",
+      "seoDescription": "Free fleet cost-per-mile calculator: combine fuel, maintenance, insurance, depreciation, tires and fees to get annual, monthly and per-mile operating cost.",
+      "eyebrow": "Free cost tool",
+      "heroTitle": "Fleet Operating Cost-Per-Mile Calculator",
+      "heroLead": "Know what each mile actually costs before you quote a route, set a reimbursement or compare two vehicles.",
+      "metaPills": [
+        "No sign-up",
+        "Fixed + variable",
+        "Works on mobile"
+      ],
+      "intro": "A fuel-only cost per mile flatters every vehicle. This calculator spreads fuel and maintenance across annual miles, adds insurance, depreciation, tires and fees, and returns the total annual, monthly and per-mile cost of keeping a vehicle on the road.",
+      "formulaTitle": "How the cost per mile is built",
+      "formulaLead": "Variable costs move with miles; fixed costs arrive whether the truck works or not. The calculator keeps both visible and then blends them.",
+      "formulas": [
+        {
+          "label": "Annual fuel cost",
+          "code": "Annual miles ÷ MPG × Fuel price",
+          "note": "Fuel is the largest variable cost for most small-fleet vehicles."
+        },
+        {
+          "label": "Variable cost",
+          "code": "Fuel + Maintenance + Tires",
+          "note": "These lines rise as annual miles rise."
+        },
+        {
+          "label": "Fixed cost",
+          "code": "Insurance + Depreciation + Fees",
+          "note": "These costs are committed even when the vehicle sits."
+        },
+        {
+          "label": "Cost per mile",
+          "code": "Total annual cost ÷ Annual miles",
+          "note": "Use this as the floor for route pricing and reimbursement decisions."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Annual fuel",
+            "24,000 ÷ 18 × $3.65",
+            "$4,866.67"
+          ],
+          [
+            "Maintenance",
+            "Annual maintenance reserve",
+            "$1,400.00"
+          ],
+          [
+            "Tires",
+            "Annual tire reserve",
+            "$900.00"
+          ],
+          [
+            "Variable cost",
+            "Fuel + maintenance + tires",
+            "$7,166.67"
+          ],
+          [
+            "Insurance",
+            "Annual premium",
+            "$1,800.00"
+          ],
+          [
+            "Depreciation",
+            "Annual replacement reserve",
+            "$4,200.00"
+          ],
+          [
+            "Fees",
+            "Registration, permits and software",
+            "$650.00"
+          ],
+          [
+            "Fixed cost",
+            "Insurance + depreciation + fees",
+            "$6,650.00"
+          ],
+          [
+            "Cost per mile",
+            "($7,166.67 + $6,650) ÷ 24,000",
+            "$0.576"
+          ]
+        ]
+      },
+      "howToTitle": "How to calculate a cost per mile you can use in a quote",
+      "steps": [
+        "Start with annual miles from the odometer log, not a round target you hope to drive.",
+        "Use actual MPG and a fuel price that reflects your typical buying pattern, including taxes and card fees.",
+        "Add maintenance and tires as annual reserves; a large repair should be spread over the miles it serves.",
+        "Enter insurance, depreciation or lease cost, and annual fees for registration, permits and fleet software.",
+        "Review the per-mile number quarterly. A route quote built on last year's fuel price can lose money quietly."
+      ],
+      "notes": [
+        {
+          "heading": "Why fuel-only math hides the real cost",
+          "body": "At 18 MPG and $3.65 per gallon, fuel is about $0.203 per mile. Add maintenance, tires, insurance, depreciation and fees and the example van lands near $0.576 per mile. A route that only covers fuel is losing money on every stop. Keep the full number in front of you when setting delivery charges or driver reimbursement."
+        },
+        {
+          "heading": "Depreciation is a real cost even when no invoice arrives",
+          "body": "A van loses value every year whether or not you write a check. Setting a monthly replacement reserve turns that invisible cost into a budget line. When the transmission fails or the truck hits 180,000 miles, the reserve is what keeps the fleet from borrowing at the worst possible moment."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should driver wages be included in cost per mile?",
+          "a": "It depends on the decision. For vehicle ownership and route economics, keep driver pay separate so you can compare trucks on the same basis. For a customer delivery price, add driver time and benefits on top of the vehicle cost per mile."
+        },
+        {
+          "q": "What is a typical cost per mile for a small fleet van?",
+          "a": "It varies widely with fuel prices, vehicle age and annual miles. A service van at 18 MPG with full fixed costs often lands between $0.50 and $0.75 per mile before driver pay. Use your own costs rather than an industry average."
+        },
+        {
+          "q": "How do I account for a lease instead of depreciation?",
+          "a": "Enter the annual lease payment in the depreciation field and reduce or remove the ownership depreciation line. Keep the rest of the fixed costs in place. The goal is to capture the annual cost of having the vehicle available, whatever the financing structure."
+        }
+      ],
+      "calc": {
+        "title": "Fleet Operating Cost-Per-Mile Calculator",
+        "subtitle": "Fuel, maintenance, fixed costs and annual miles to one dependable CPM.",
+        "kicker": "Cost per mile",
+        "note": "Enter annual reserves rather than a single repair month. The result is a planning cost per mile before driver wages.",
+        "presets": [
+          {
+            "key": "service-van",
+            "label": "Service van · 24k miles",
+            "values": {
+              "annualMiles": 24000,
+              "fuelPrice": 3.65,
+              "mpg": 18,
+              "maintenanceAnnual": 1400,
+              "tiresAnnual": 900,
+              "insuranceAnnual": 1800,
+              "depreciationAnnual": 4200,
+              "feesAnnual": 650
+            }
+          },
+          {
+            "key": "pickup",
+            "label": "Work pickup · 32k miles",
+            "values": {
+              "annualMiles": 32000,
+              "fuelPrice": 3.85,
+              "mpg": 14,
+              "maintenanceAnnual": 2100,
+              "tiresAnnual": 1200,
+              "insuranceAnnual": 2300,
+              "depreciationAnnual": 6800,
+              "feesAnnual": 850
+            }
+          },
+          {
+            "key": "box-truck",
+            "label": "Box truck · 38k miles",
+            "values": {
+              "annualMiles": 38000,
+              "fuelPrice": 3.48,
+              "mpg": 8.9,
+              "maintenanceAnnual": 4200,
+              "tiresAnnual": 2400,
+              "insuranceAnnual": 3900,
+              "depreciationAnnual": 9500,
+              "feesAnnual": 1200
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "annualMiles",
+            "label": "Annual miles",
+            "type": "number",
+            "default": 24000,
+            "min": 0,
+            "step": 500,
+            "unit": "mi"
+          },
+          {
+            "key": "fuelPrice",
+            "label": "Fuel price",
+            "type": "number",
+            "default": 3.65,
+            "min": 0,
+            "step": 0.05,
+            "prefix": "$",
+            "unit": "/gal"
+          },
+          {
+            "key": "mpg",
+            "label": "Actual MPG",
+            "type": "number",
+            "default": 18,
+            "min": 1,
+            "step": 0.5,
+            "unit": "mpg"
+          },
+          {
+            "key": "maintenanceAnnual",
+            "label": "Maintenance (annual)",
+            "type": "number",
+            "default": 1400,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "tiresAnnual",
+            "label": "Tires (annual reserve)",
+            "type": "number",
+            "default": 900,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "insuranceAnnual",
+            "label": "Insurance (annual)",
+            "type": "number",
+            "default": 1800,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "depreciationAnnual",
+            "label": "Depreciation / lease",
+            "type": "number",
+            "default": 4200,
+            "min": 0,
+            "step": 100,
+            "prefix": "$"
+          },
+          {
+            "key": "feesAnnual",
+            "label": "Fees & permits",
+            "type": "number",
+            "default": 650,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          }
+        ],
+        "compute": "var miles=Math.max(0,Number(v.annualMiles));var price=Math.max(0,Number(v.fuelPrice));var mpg=Math.max(1,Number(v.mpg));var fuel=miles/mpg*price;var maintenance=Math.max(0,Number(v.maintenanceAnnual));var tires=Math.max(0,Number(v.tiresAnnual));var insurance=Math.max(0,Number(v.insuranceAnnual));var depreciation=Math.max(0,Number(v.depreciationAnnual));var fees=Math.max(0,Number(v.feesAnnual));var variable=fuel+maintenance+tires;var fixed=insurance+depreciation+fees;var total=variable+fixed;var costPerMile=miles>0?total/miles:0;var variablePerMile=miles>0?variable/miles:0;var fixedPerMile=miles>0?fixed/miles:0;var fuelPerMile=miles>0?fuel/miles:0;var monthly=total/12;var variableShare=total>0?variable/total*100:0;return {costPerMile:costPerMile,totalAnnual:total,monthly:monthly,fuelPerMile:fuelPerMile,fuelAnnual:fuel,maintenanceAnnual:maintenance,tiresAnnual:tires,variableAnnual:variable,fixedAnnual:fixed,variablePerMile:variablePerMile,fixedPerMile:fixedPerMile,variableShare:variableShare};",
+        "results": [
+          {
+            "key": "costPerMile",
+            "label": "Total cost per mile",
+            "format": "currency",
+            "digits": 2,
+            "sub": "All vehicle costs ÷ annual miles"
+          },
+          {
+            "key": "totalAnnual",
+            "label": "Annual operating cost",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Variable plus fixed costs"
+          },
+          {
+            "key": "monthly",
+            "label": "Monthly cost",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Annual cost ÷ 12"
+          },
+          {
+            "key": "fuelPerMile",
+            "label": "Fuel cost per mile",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Fuel only, before other costs"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "fuelAnnual",
+            "label": "Fuel",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "maintenanceAnnual",
+            "label": "Maintenance",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "tiresAnnual",
+            "label": "Tires",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "fixedAnnual",
+            "label": "Fixed costs",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "variableShare",
+            "label": "Variable share of cost",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "fixedPerMile",
+            "label": "Fixed cost per mile",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.fixedPerMile > m.variablePerMile",
+            "level": "info",
+            "text": "Fixed costs are more than half of your cost per mile. More utilization spreads those costs and can lower the per-mile figure."
+          },
+          {
+            "when": "m.fuelPerMile > 0.25",
+            "level": "warn",
+            "text": "Fuel alone is above $0.25 per mile. Check MPG, fuel price and idle time before quoting long routes."
+          },
+          {
+            "when": "v.annualMiles < 12000",
+            "level": "warn",
+            "text": "Low annual mileage makes fixed costs expensive per mile. Confirm the vehicle still earns enough to justify the insurance and depreciation."
+          },
+          {
+            "when": "m.costPerMile > 0",
+            "level": "ok",
+            "text": "Review this number quarterly and before any route quote. Keep driver wages separate until you price the full delivery."
+          }
+        ],
+        "copy": {
+          "title": "AXLELEDGER — COST PER MILE",
+          "lines": [
+            "Annual miles: {annualMiles} · fuel price: {fuelPrice}/gal · MPG: {mpg}",
+            "Fuel: {fuelAnnual} · maintenance: {maintenanceAnnual} · tires: {tiresAnnual}",
+            "Fixed costs: {fixedAnnual}",
+            "Total annual cost: {totalAnnual} · monthly: {monthly}",
+            "Total cost per mile: {costPerMile} (fuel: {fuelPerMile}, fixed: {fixedPerMile})"
+          ],
+          "footer": "Cost per mile excludes driver wages and taxes. Use it as a vehicle-cost floor when pricing routes."
+        }
+      }
+    },
+    {
+      "slug": "quarterly-fuel-reconciler",
+      "name": "Quarterly Odometer & Fuel Card Reconciler",
+      "navLabel": "Quarterly Reconciler",
+      "navHint": "Odometer, fuel card and variance",
+      "cardTitle": "Quarterly Odometer & Fuel Card Reconciler",
+      "cardDescription": "Reconcile a quarter of odometer miles, fuel card spend, personal miles and expected gallons for one vehicle.",
+      "cardCta": "Reconcile a quarter",
+      "icon": "receipt",
+      "seoTitle": "Quarterly Odometer & Fuel Card Reconciliation Calculator (Free) | AxleLedger",
+      "seoDescription": "Free quarterly fuel reconciler: enter opening and closing odometers, gallons, card spend, expected MPG and personal miles to see actual MPG, gallon gap and cost per business mile.",
+      "eyebrow": "Free quarter-close tool",
+      "heroTitle": "Quarterly Odometer & Fuel Card Reconciler",
+      "heroLead": "Close the quarter with a mileage, gallon and card-spend story that matches the odometer.",
+      "metaPills": [
+        "No sign-up",
+        "Business miles separated",
+        "Works on mobile"
+      ],
+      "intro": "Quarterly reconciliation is where small fleets find money. This calculator takes opening and closing odometers, gallons purchased, fuel card spend and personal miles, then reports the business miles, actual MPG, expected gallons, gallon gap, card variance and cost per business mile.",
+      "formulaTitle": "How the quarter reconciles",
+      "formulaLead": "The odometer sets total miles, personal miles are removed, and the remaining business miles establish how many gallons the route should have used.",
+      "formulas": [
+        {
+          "label": "Total miles",
+          "code": "Closing odometer − Opening odometer",
+          "note": "Use quarter-start and quarter-end readings from the same vehicle."
+        },
+        {
+          "label": "Business miles",
+          "code": "Total miles − Personal miles",
+          "note": "Personal and commuting miles stay in total miles but leave the business cost calculation."
+        },
+        {
+          "label": "Expected gallons",
+          "code": "Business miles ÷ Expected MPG",
+          "note": "Compare this with total gallons purchased for the quarter."
+        },
+        {
+          "label": "Cost per business mile",
+          "code": "Fuel card spend ÷ Business miles",
+          "note": "This is fuel cost only; add maintenance and fixed costs on the Cost-Per-Mile tab."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Opening odometer",
+            "Start of quarter",
+            "41,102 mi"
+          ],
+          [
+            "Closing odometer",
+            "End of quarter",
+            "42,118 mi"
+          ],
+          [
+            "Total miles",
+            "42,118 − 41,102",
+            "1,016 mi"
+          ],
+          [
+            "Personal miles",
+            "Log or owner statement",
+            "34 mi"
+          ],
+          [
+            "Business miles",
+            "1,016 − 34",
+            "982 mi"
+          ],
+          [
+            "Expected gallons",
+            "982 ÷ 8.5 mpg",
+            "115.5 gal"
+          ],
+          [
+            "Actual gallons",
+            "Fuel card statement",
+            "118.6 gal"
+          ],
+          [
+            "Gallon gap",
+            "118.6 − 115.5",
+            "+3.1 gal"
+          ],
+          [
+            "Fuel card variance",
+            "$418.24 − (118.6 × $3.48)",
+            "$5.51"
+          ]
+        ]
+      },
+      "howToTitle": "How to close a quarterly fuel reconciliation",
+      "steps": [
+        "Copy the opening and closing odometers from the first and last mileage entries in the quarter.",
+        "Enter total gallons from the fuel card statement and the total card spend for the same date range.",
+        "Subtract documented personal or commuting miles from total miles to get business miles.",
+        "Use the vehicle's expected MPG for the quarter; adjust for winter blend or a route change if you have evidence.",
+        "Review the gallon gap and card variance, then attach notes for any swipe you cannot explain."
+      ],
+      "notes": [
+        {
+          "heading": "Personal miles belong in the log, not the business cost",
+          "body": "A vehicle used for both family errands and job sites still has total miles on the odometer. Removing personal miles from the business calculation is what keeps the deduction and the cost per business mile defensible. Log the date, driver and purpose for any personal trip that is material enough to affect the quarter."
+        },
+        {
+          "heading": "Card spend and pump price are separate checks",
+          "body": "Gallons × pump price tells you what the fuel should have cost. The card statement tells you what was charged. A variance between those two numbers points to fees, a price mismatch, a split transaction or a receipt that does not belong to this vehicle. Run both checks before calling the quarter closed."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What if the fuel card is shared across two vehicles?",
+          "a": "The reconciler is designed for one vehicle at a time. If a card is shared, split the statement by vehicle using receipts or telematics before entering gallons and spend. A shared card will otherwise create false gallon gaps on both vehicles."
+        },
+        {
+          "q": "How do I handle a fuel purchase that crosses the quarter boundary?",
+          "a": "Use a consistent cutoff. Either include purchases posted inside the quarter and match odometers to the same date, or accrue the boundary fill-up and reverse it next quarter. Do not mix a quarter-end odometer with a card statement that includes next month's swipe."
+        },
+        {
+          "q": "Why is my actual MPG different from expected MPG?",
+          "a": "Idling, payload, tire pressure, weather, city stops and driver habits all change MPG. Expected MPG should be the vehicle's recent normal, not its best tank. If the gap persists for two quarters, inspect the vehicle or the routes."
+        }
+      ],
+      "calc": {
+        "title": "Quarterly Odometer & Fuel Card Reconciler",
+        "subtitle": "One vehicle, one quarter, odometer and fuel card on the same page.",
+        "kicker": "Quarter reconciliation",
+        "note": "Use one vehicle and one card statement. Split shared cards before entering gallons and spend.",
+        "presets": [
+          {
+            "key": "van-q4",
+            "label": "Van 01 · Q4",
+            "values": {
+              "openingOdometer": 41102,
+              "closingOdometer": 42118,
+              "gallonsPurchased": 118.6,
+              "fuelCardSpend": 418.24,
+              "pricePerGallon": 3.48,
+              "expectedMpg": 8.5,
+              "personalMiles": 34
+            }
+          },
+          {
+            "key": "pickup-q4",
+            "label": "Pickup 02 · Q4",
+            "values": {
+              "openingOdometer": 48920,
+              "closingOdometer": 51204,
+              "gallonsPurchased": 148.2,
+              "fuelCardSpend": 526.12,
+              "pricePerGallon": 3.55,
+              "expectedMpg": 15.2,
+              "personalMiles": 118
+            }
+          },
+          {
+            "key": "boxtruck-q4",
+            "label": "Box truck 03 · Q4",
+            "values": {
+              "openingOdometer": 84844,
+              "closingOdometer": 88750,
+              "gallonsPurchased": 468.2,
+              "fuelCardSpend": 1629.34,
+              "pricePerGallon": 3.48,
+              "expectedMpg": 8.9,
+              "personalMiles": 0
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "openingOdometer",
+            "label": "Opening odometer",
+            "type": "number",
+            "default": 41102,
+            "min": 0,
+            "step": 1,
+            "unit": "mi"
+          },
+          {
+            "key": "closingOdometer",
+            "label": "Closing odometer",
+            "type": "number",
+            "default": 42118,
+            "min": 0,
+            "step": 1,
+            "unit": "mi"
+          },
+          {
+            "key": "gallonsPurchased",
+            "label": "Gallons purchased",
+            "type": "number",
+            "default": 118.6,
+            "min": 0,
+            "step": 0.1,
+            "unit": "gal"
+          },
+          {
+            "key": "fuelCardSpend",
+            "label": "Fuel card spend",
+            "type": "number",
+            "default": 418.24,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$"
+          },
+          {
+            "key": "pricePerGallon",
+            "label": "Pump price",
+            "type": "number",
+            "default": 3.48,
+            "min": 0,
+            "step": 0.01,
+            "prefix": "$",
+            "unit": "/gal"
+          },
+          {
+            "key": "expectedMpg",
+            "label": "Expected MPG",
+            "type": "number",
+            "default": 8.5,
+            "min": 1,
+            "step": 0.1,
+            "unit": "mpg"
+          },
+          {
+            "key": "personalMiles",
+            "label": "Personal miles",
+            "type": "number",
+            "default": 34,
+            "min": 0,
+            "step": 1,
+            "unit": "mi"
+          }
+        ],
+        "compute": "var open=Math.max(0,Number(v.openingOdometer));var close=Math.max(0,Number(v.closingOdometer));var totalMiles=Math.max(0,close-open);var personal=Math.min(totalMiles,Math.max(0,Number(v.personalMiles)));var businessMiles=Math.max(0,totalMiles-personal);var gallons=Math.max(0,Number(v.gallonsPurchased));var spend=Math.max(0,Number(v.fuelCardSpend));var price=Math.max(0,Number(v.pricePerGallon));var expectedMpg=Math.max(1,Number(v.expectedMpg));var actualMpg=gallons>0?totalMiles/gallons:0;var expectedGallons=businessMiles/expectedMpg;var gallonGap=gallons-expectedGallons;var variancePct=expectedGallons>0?gallonGap/expectedGallons*100:0;var spendAtPump=gallons*price;var cardGap=spend-spendAtPump;var costPerBusinessMile=businessMiles>0?spend/businessMiles:0;return {totalMiles:totalMiles,businessMiles:businessMiles,expectedGallons:expectedGallons,actualMpg:actualMpg,gallonGap:gallonGap,variancePct:variancePct,spendAtPump:spendAtPump,cardGap:cardGap,costPerBusinessMile:costPerBusinessMile,fuelCardSpend:spend};",
+        "results": [
+          {
+            "key": "gallonGap",
+            "label": "Gallon gap",
+            "format": "number",
+            "digits": 1,
+            "sub": "Purchased gallons minus expected gallons"
+          },
+          {
+            "key": "cardGap",
+            "label": "Card spend variance",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Card total minus gallons × pump price"
+          },
+          {
+            "key": "actualMpg",
+            "label": "Actual MPG",
+            "format": "number",
+            "digits": 1,
+            "sub": "Total miles ÷ gallons purchased"
+          },
+          {
+            "key": "costPerBusinessMile",
+            "label": "Fuel cost / business mile",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Card spend ÷ business miles"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "totalMiles",
+            "label": "Total miles",
+            "format": "integer"
+          },
+          {
+            "key": "businessMiles",
+            "label": "Business miles",
+            "format": "integer"
+          },
+          {
+            "key": "expectedGallons",
+            "label": "Expected gallons",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "variancePct",
+            "label": "Gallon variance",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "spendAtPump",
+            "label": "Gallons × pump price",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "fuelCardSpend",
+            "label": "Fuel card spend",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.variancePct > 7",
+            "level": "warn",
+            "text": "The quarter is more than 7% over expected gallons. Check card sharing, unlogged trips and the quarter-end cutoff."
+          },
+          {
+            "when": "Math.abs(m.cardGap) > 10",
+            "level": "warn",
+            "text": "Card spend differs from gallons × pump price by more than $10. Look for fees, a price mismatch or a misplaced receipt."
+          },
+          {
+            "when": "v.personalMiles > 0",
+            "level": "info",
+            "text": "Personal miles are separated from business miles. Keep the supporting log if the amount is material to the quarter."
+          },
+          {
+            "when": "m.businessMiles > 0",
+            "level": "ok",
+            "text": "Attach the reconciled summary to the quarter's records so next quarter has a clean baseline."
+          }
+        ],
+        "copy": {
+          "title": "AXLELEDGER — QUARTERLY FUEL RECONCILIATION",
+          "lines": [
+            "Odometer: {openingOdometer} to {closingOdometer} · total miles: {totalMiles} · business miles: {businessMiles}",
+            "Gallons: {gallonsPurchased} · expected: {expectedGallons} · gap: {gallonGap} ({variancePct}%)",
+            "Fuel card spend: {fuelCardSpend} · at pump price: {spendAtPump} · card gap: {cardGap}",
+            "Actual MPG: {actualMpg} · fuel cost per business mile: {costPerBusinessMile}"
+          ],
+          "footer": "One vehicle, one quarter. Split shared fuel cards before using these numbers."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "fleet mileage reconciliation spreadsheet",
+    "standard mileage vs actual expense calculator",
+    "fuel card variance report template",
+    "cost per mile calculator for small fleet",
+    "quarterly odometer reconciliation sheet",
+    "fleet fuel discrepancy tracker",
+    "small fleet mileage log excel",
+    "business mileage deduction estimator",
+    "truck fuel cost per mile spreadsheet",
+    "fleet fuel card audit template",
+    "vehicle cost per mile calculator",
+    "mileage log reconciliation for taxes",
+    "fuel purchase variance calculator",
+    "small fleet quarterly fuel report",
+    "odometer and fuel card matching template"
+  ],
+  "guides": [
+    "fleet-mileage-fuel-reconciliation",
+    "standard-mileage-vs-actual-expense"
+  ]
+}

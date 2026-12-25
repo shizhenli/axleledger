@@ -1,0 +1,36 @@
+{
+  "slug": "axleledger",
+  "siteId": "G07-axleledger",
+  "brandName": "AxleLedger",
+  "tagline": "Small-Fleet Mileage & Fuel Reconciliation System",
+  "niche": "US small-fleet owners and vehicle administrators",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/axleledger",
+  "ga4MeasurementId": "",
+  "productName": "Small Fleet Mileage & Fuel Reconciliation Pack",
+  "productShortName": "Fleet Reconciliation Pack",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_dEWQ7wdFjIXeAcvT0cYoy",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "architect-slate",
+  "heroImage": "/images/axleledger-hero.jpg",
+  "guideSlugs": [
+    "fleet-mileage-fuel-reconciliation",
+    "standard-mileage-vs-actual-expense"
+  ],
+  "tools": [
+    "/tools/mileage-deduction-estimator/",
+    "/tools/fuel-discrepancy-checker/",
+    "/tools/cost-per-mile-calculator/",
+    "/tools/quarterly-fuel-reconciler/"
+  ],
+  "theme": {
+    "bg": "#F5F7F9",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "accent": "#D97706",
+    "accent_soft": "#FEF3C7",
+    "secondary": "#1E3A8A"
+  }
+}
